@@ -1,0 +1,35 @@
+{
+  "name": "lyria-actividad-09-rutas-login",
+  "version": "1.0.0",
+  "description": "Actividad 09: rutas, registro e inicio de sesión en React conectado a API Express + MongoDB para Lyria.",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node scripts/dev-fullstack.mjs",
+    "dev:back": "node --watch src/index.js",
+    "dev:front": "npm --prefix frontend run dev",
+    "postinstall": "npm --prefix frontend install"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "mongoose",
+    "jwt",
+    "bcrypt",
+    "react",
+    "vite",
+    "lyria"
+  ],
+  "author": "Maria Paula Valbuena Romero - Lucia Testa",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "chalk": "^5.6.2",
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "^7.2.0",
+    "mongoose": "^9.4.1"
+  }
+}
